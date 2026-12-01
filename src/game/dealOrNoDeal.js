@@ -1,8 +1,8 @@
 // Pure local-state logic for the "Deal or No Deal" party game mode.
 // No Supabase, no persistence — everything lives in React component state.
 //
-// Every round shows 6 CLOSED Pokeballs that share one theme (Generation, Color,
-// or Legendary/Mythical). Players claim one ball each (mystery until opened),
+// Every round shows 6 CLOSED Pokeballs that share one randomly chosen theme.
+// Players claim one ball each (mystery until opened),
 // then each gets ONE deal: keep the revealed Pokemon, or swap it for a different
 // remaining closed ball (the one they give up is burned). Round action order flips
 // each round: Round 1 = A pick, B pick, B deal, A deal; Round 2 = B,A,A,B; etc.
@@ -15,7 +15,7 @@
 import defaultPokemonList from '../data/pokemon.json' with { type: 'json' };
 import formsList from '../data/forms.json' with { type: 'json' };
 import speciesMeta from '../data/speciesMeta.json' with { type: 'json' };
-import { enrichEntry, enrichFormEntry, entryGeneration, normalizeGens, ALL_GENS, SHINY_CHANCE } from './mysteryDraft.js';
+import { enrichEntry, enrichFormEntry, entryGeneration, normalizeGens, ALL_GENS, SHINY_CHANCE, baseStatTotal } from './mysteryDraft.js';
 
 export const ROUNDS = 6;
 export const BALLS_PER_SET = 6;
@@ -24,7 +24,81 @@ export const THEME_CATEGORIES = [
   { id: 'gen', label: 'Generation' },
   { id: 'color', label: 'Color' },
   { id: 'legend', label: 'Legendary / Mythical' },
+  { id: 'type', label: 'Type' },
+  { id: 'stage', label: 'Evolution Stage' },
+  { id: 'form', label: 'Form' },
+  { id: 'power', label: 'Power Tier' },
+  { id: 'stat', label: 'Stat Specialist' },
+  { id: 'size', label: 'Size' },
+  { id: 'egg', label: 'Egg Group' },
 ];
+
+const STAT_KEYS = ['hp', 'attack', 'defense', 'specialAttack', 'specialDefense', 'speed'];
+
+const STAT_LABELS = {
+  hp: 'High HP',
+  attack: 'Attack Powerhouse',
+  defense: 'Wall',
+  specialAttack: 'Special Attacker',
+  specialDefense: 'Special Wall',
+  speed: 'Speedster',
+};
+
+const POWER_LABELS = {
+  low: 'Under 400 BST',
+  mid: '400-499 BST',
+  high: '500-599 BST',
+  elite: '600+ BST',
+};
+
+const STAGE_LABELS = {
+  final: 'Fully Evolved',
+  growing: 'Base & Mid-stage',
+  form: 'Alternate Form',
+};
+
+const FORM_LABELS = {
+  form: 'Alternate Form',
+  mega: 'Mega Evolution',
+  primal: 'Primal Reversion',
+  regional: 'Regional Form',
+  totem: 'Totem Form',
+  gmax: 'Gigantamax',
+};
+
+const SIZE_LABELS = {
+  tiny: 'Tiny',
+  short: 'Short',
+  average: 'Average',
+  tall: 'Tall',
+  giant: 'Giant',
+};
+
+const SIZE_BANDS = [
+  { id: 'tiny', max: 0.4 },
+  { id: 'short', max: 0.8 },
+  { id: 'average', max: 1.5 },
+  { id: 'tall', max: 3 },
+  { id: 'giant', max: Infinity },
+];
+
+const EGG_GROUP_LABELS = {
+  ground: 'Field',
+  'no-eggs': 'No Eggs',
+  water1: 'Water 1',
+  bug: 'Bug',
+  plant: 'Grass',
+  mineral: 'Mineral',
+  monster: 'Monster',
+  flying: 'Flying',
+  dragon: 'Dragon',
+  humanshape: 'Human-Like',
+  fairy: 'Fairy',
+  indeterminate: 'Amorphous',
+  water3: 'Water 3',
+  water2: 'Water 2',
+  ditto: 'Ditto',
+};
 
 function defaultRng() {
   const buf = new Uint32Array(1);
@@ -64,6 +138,92 @@ function enrichPokemon(p, shiny) {
   return enrichEntry(p, speciesMeta, shiny);
 }
 
+function powerTier(p) {
+  const bst = baseStatTotal(p);
+  if (bst < 400) return 'low';
+  if (bst < 500) return 'mid';
+  if (bst < 600) return 'high';
+  return 'elite';
+}
+
+function statSpecialty(p) {
+  const stats = p.stats || {};
+  return STAT_KEYS.reduce(
+    (best, key) => (Number(stats[key]) > Number(stats[best]) ? key : best),
+    STAT_KEYS[0]
+  );
+}
+
+function sizeTier(p) {
+  const meta = speciesMeta[isForm(p) ? p.dexNo : p.id] || {};
+  const height = Number(p.height) || Number(meta.height) || 0;
+  if (!height) return null;
+  return (SIZE_BANDS.find((band) => height <= band.max) || SIZE_BANDS[SIZE_BANDS.length - 1]).id;
+}
+
+function eggGroups(p) {
+  const meta = speciesMeta[isForm(p) ? p.dexNo : p.id] || {};
+  return meta.eggGroups || [];
+}
+
+function groupKeysFor(p, category) {
+  switch (category) {
+    case 'gen':
+      return [getGen(p)];
+    case 'color': {
+      const color = getColor(p);
+      return color ? [color] : [];
+    }
+    case 'legend':
+      return isRarer(p) ? ['legend'] : [];
+    case 'type':
+      return p.types || [];
+    case 'stage':
+      return isForm(p) ? ['form'] : [p.isFinalEvolution ? 'final' : 'growing'];
+    case 'form':
+      return isForm(p) && p.kind ? [p.kind] : [];
+    case 'power':
+      return [powerTier(p)];
+    case 'stat':
+      return [statSpecialty(p)];
+    case 'size': {
+      const size = sizeTier(p);
+      return size ? [size] : [];
+    }
+    case 'egg':
+      return eggGroups(p);
+    default:
+      return [];
+  }
+}
+
+function groupLabel(category, key) {
+  switch (category) {
+    case 'gen':
+      return `Gen ${key}`;
+    case 'color':
+      return titleCase(key);
+    case 'legend':
+      return 'Legendary / Mythical';
+    case 'type':
+      return `${titleCase(key)}-type`;
+    case 'stage':
+      return STAGE_LABELS[key] || titleCase(key);
+    case 'form':
+      return FORM_LABELS[key] || titleCase(key);
+    case 'power':
+      return POWER_LABELS[key] || titleCase(key);
+    case 'stat':
+      return STAT_LABELS[key] || titleCase(key);
+    case 'size':
+      return SIZE_LABELS[key] || titleCase(key);
+    case 'egg':
+      return EGG_GROUP_LABELS[key] || titleCase(key);
+    default:
+      return titleCase(key);
+  }
+}
+
 /**
  * Fisher-Yates shuffle a copy of the array using the provided RNG.
  * Returns the shuffled copy (does not mutate original).
@@ -95,29 +255,20 @@ function buildEligiblePool(gens = ALL_GENS) {
  */
 function candidatesForTheme(category, pool, usedIds, rng) {
   const unused = pool.filter((p) => !usedIds.has(p.id));
+  const byGroup = {};
 
-  if (category === 'gen') {
-    const gens = [...new Set(unused.map(getGen))].sort((a, b) => a - b);
-    if (gens.length === 0) return { candidates: [], label: '' };
-    const g = gens[Math.floor(rng() * gens.length)];
-    return { candidates: unused.filter((p) => getGen(p) === g), label: `Gen ${g}` };
-  }
-
-  if (category === 'color') {
-    const byColor = {};
-    unused.forEach((p) => {
-      const c = getColor(p);
-      if (c) (byColor[c] = byColor[c] || []).push(p);
+  unused.forEach((p) => {
+    groupKeysFor(p, category).forEach((key) => {
+      if (key === null || key === undefined || key === '') return;
+      if (!byGroup[key]) byGroup[key] = [];
+      byGroup[key].push(p);
     });
-    const keys = Object.keys(byColor).filter((c) => byColor[c].length >= BALLS_PER_SET);
-    if (keys.length === 0) return { candidates: [], label: '' };
-    const c = keys[Math.floor(rng() * keys.length)];
-    return { candidates: byColor[c], label: titleCase(c) };
-  }
+  });
 
-  // legend
-  const legendPool = unused.filter((p) => isRarer(p));
-  return { candidates: legendPool, label: 'Legendary / Mythical' };
+  const keys = Object.keys(byGroup).filter((key) => byGroup[key].length >= BALLS_PER_SET);
+  if (keys.length === 0) return { candidates: [], label: '' };
+  const key = keys[Math.floor(rng() * keys.length)];
+  return { candidates: byGroup[key], label: groupLabel(category, key) };
 }
 
 /**

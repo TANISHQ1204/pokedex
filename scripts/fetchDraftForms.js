@@ -283,6 +283,8 @@ async function processForm(name, cls) {
     label: cls.label,
     generation,
     rarer: !!meta.rarer,
+    height: (d.height || 0) / 10,
+    weight: (d.weight || 0) / 10,
     color: meta.color || 'unknown',
     genus: meta.genus || '',
     types: (d.types || []).map((t) => t.type.name),

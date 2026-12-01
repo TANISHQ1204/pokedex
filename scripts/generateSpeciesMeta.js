@@ -23,12 +23,19 @@ function main() {
     const raw = JSON.parse(fs.readFileSync(speciesPath, 'utf-8'));
     const enGenus = (raw.genera || []).find((g) => g.language && g.language.name === 'en');
     const gen = generationFromUrl(raw.generation && raw.generation.url);
+    const pokemonPath = path.join(__dirname, '.cache/pokemon', `${id}.json`);
+    const pokemonRaw = fs.existsSync(pokemonPath)
+      ? JSON.parse(fs.readFileSync(pokemonPath, 'utf-8'))
+      : null;
 
     meta[id] = {
       color: (raw.color && raw.color.name) || 'unknown',
       gen: gen || Math.ceil(id / 151),
       genus: (enGenus && enGenus.genus) || '',
       rarer: !!(raw.is_legendary || raw.is_mythical),
+      eggGroups: (raw.egg_groups || []).map((g) => g.name),
+      height: pokemonRaw ? (pokemonRaw.height || 0) / 10 : null,
+      weight: pokemonRaw ? (pokemonRaw.weight || 0) / 10 : null,
     };
   }
 

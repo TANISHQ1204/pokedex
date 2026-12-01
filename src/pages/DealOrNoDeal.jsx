@@ -136,9 +136,9 @@ function SetupScreen({ initial, onStart }) {
         </div>
         <h2 style={{ margin: 0, fontSize: '1.5rem', color: '#f8fafc' }}>Deal or No Deal Setup</h2>
         <p style={{ margin: '0.4rem 0 0 0', color: '#94a3b8', fontSize: '0.9rem' }}>
-          The arbitrator runs this screen. 6 rounds × 6 closed Pokéballs, every set sharing one theme —
-          a Generation, a Color, or Legendary/Mythical. Base species, alternate forms, legendaries &amp; mythicals all
-          have an equal chance, and no Pokémon repeats across all 6 rounds. Players take turns claiming a mystery ball,
+          The arbitrator runs this screen. 6 rounds × 6 closed Pokéballs, every set sharing one randomly chosen theme —
+          Generation, Color, Legendary/Mythical, Type, Evolution Stage, Form, Power Tier, Stat Specialist, Size, or Egg Group.
+          Base species, alternate forms, legendaries &amp; mythicals all have an equal chance, and no Pokémon repeats across all 6 rounds. Players take turns claiming a mystery ball,
           then each gets ONE deal: keep what you opened, or swap it for a different closed ball (your first pick is burned).
           Round order flips each round (A,B,B,A then B,A,A,B). Build a 6-Pokémon team and win the draft-style summary!
         </p>

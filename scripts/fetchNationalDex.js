@@ -288,6 +288,8 @@ async function processPokemon(id) {
   return {
     id: pokeData.id,
     name: pokeData.name,
+    height: (pokeData.height || 0) / 10,
+    weight: (pokeData.weight || 0) / 10,
     types: types,
     stats: {
       hp,

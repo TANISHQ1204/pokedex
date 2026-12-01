@@ -25,7 +25,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10001.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10001.png"
     },
-    "bst": 610
+    "bst": 610,
+    "height": 1.7,
+    "weight": 60.8
   },
   {
     "id": 10002,
@@ -53,7 +55,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10002.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10002.png"
     },
-    "bst": 610
+    "bst": 610,
+    "height": 1.7,
+    "weight": 60.8
   },
   {
     "id": 10003,
@@ -81,7 +85,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10003.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10003.png"
     },
-    "bst": 610
+    "bst": 610,
+    "height": 1.7,
+    "weight": 60.8
   },
   {
     "id": 10004,
@@ -110,7 +116,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10004.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10004.png"
     },
-    "bst": 436
+    "bst": 436,
+    "height": 0.5,
+    "weight": 6.5
   },
   {
     "id": 10005,
@@ -139,7 +147,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10005.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10005.png"
     },
-    "bst": 436
+    "bst": 436,
+    "height": 0.5,
+    "weight": 6.5
   },
   {
     "id": 10006,
@@ -168,7 +178,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10006.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10006.png"
     },
-    "bst": 620
+    "bst": 620,
+    "height": 0.4,
+    "weight": 5.2
   },
   {
     "id": 10007,
@@ -197,7 +209,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10007.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10007.png"
     },
-    "bst": 710
+    "bst": 710,
+    "height": 6.9,
+    "weight": 650
   },
   {
     "id": 10008,
@@ -226,7 +240,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10008.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10008.png"
     },
-    "bst": 530
+    "bst": 530,
+    "height": 0.3,
+    "weight": 0.3
   },
   {
     "id": 10009,
@@ -255,7 +271,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10009.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10009.png"
     },
-    "bst": 530
+    "bst": 530,
+    "height": 0.3,
+    "weight": 0.3
   },
   {
     "id": 10010,
@@ -284,7 +302,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10010.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10010.png"
     },
-    "bst": 530
+    "bst": 530,
+    "height": 0.3,
+    "weight": 0.3
   },
   {
     "id": 10011,
@@ -313,7 +333,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10011.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10011.png"
     },
-    "bst": 530
+    "bst": 530,
+    "height": 0.3,
+    "weight": 0.3
   },
   {
     "id": 10012,
@@ -342,7 +364,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10012.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10012.png"
     },
-    "bst": 530
+    "bst": 530,
+    "height": 0.3,
+    "weight": 0.3
   },
   {
     "id": 10013,
@@ -370,7 +394,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10013.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10013.png"
     },
-    "bst": 434
+    "bst": 434,
+    "height": 0.3,
+    "weight": 0.8
   },
   {
     "id": 10014,
@@ -398,7 +424,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10014.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10014.png"
     },
-    "bst": 434
+    "bst": 434,
+    "height": 0.3,
+    "weight": 0.8
   },
   {
     "id": 10015,
@@ -426,7 +454,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10015.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10015.png"
     },
-    "bst": 434
+    "bst": 434,
+    "height": 0.3,
+    "weight": 0.8
   },
   {
     "id": 10017,
@@ -455,7 +485,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10017.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10017.png"
     },
-    "bst": 561
+    "bst": 561,
+    "height": 1.3,
+    "weight": 92.9
   },
   {
     "id": 10018,
@@ -484,7 +516,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10018.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10018.png"
     },
-    "bst": 620
+    "bst": 620,
+    "height": 0.6,
+    "weight": 6.5
   },
   {
     "id": 10019,
@@ -512,7 +546,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10019.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10019.png"
     },
-    "bst": 596
+    "bst": 596,
+    "height": 1.4,
+    "weight": 63
   },
   {
     "id": 10020,
@@ -541,7 +577,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10020.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10020.png"
     },
-    "bst": 596
+    "bst": 596,
+    "height": 3,
+    "weight": 61
   },
   {
     "id": 10021,
@@ -570,7 +608,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10021.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10021.png"
     },
-    "bst": 618
+    "bst": 618,
+    "height": 1.3,
+    "weight": 68
   },
   {
     "id": 10022,
@@ -599,7 +639,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10022.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10022.png"
     },
-    "bst": 725
+    "bst": 725,
+    "height": 3.3,
+    "weight": 325
   },
   {
     "id": 10023,
@@ -628,7 +670,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10023.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10023.png"
     },
-    "bst": 725
+    "bst": 725,
+    "height": 3.6,
+    "weight": 325
   },
   {
     "id": 10024,
@@ -657,7 +701,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10024.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10024.png"
     },
-    "bst": 598
+    "bst": 598,
+    "height": 1.4,
+    "weight": 48.5
   },
   {
     "id": 10026,
@@ -686,7 +732,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10026.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10026.png"
     },
-    "bst": 512
+    "bst": 512,
+    "height": 1.7,
+    "weight": 53
   },
   {
     "id": 10027,
@@ -715,7 +763,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10027.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10027.png"
     },
-    "bst": 344
+    "bst": 344,
+    "height": 0.3,
+    "weight": 3.5
   },
   {
     "id": 10028,
@@ -744,7 +794,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10028.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10028.png"
     },
-    "bst": 346
+    "bst": 346,
+    "height": 0.5,
+    "weight": 7.5
   },
   {
     "id": 10029,
@@ -773,7 +825,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10029.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10029.png"
     },
-    "bst": 347
+    "bst": 347,
+    "height": 0.8,
+    "weight": 15
   },
   {
     "id": 10030,
@@ -802,7 +856,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10030.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10030.png"
     },
-    "bst": 505
+    "bst": 505,
+    "height": 0.7,
+    "weight": 9.5
   },
   {
     "id": 10031,
@@ -831,7 +887,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10031.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10031.png"
     },
-    "bst": 509
+    "bst": 509,
+    "height": 1.1,
+    "weight": 14
   },
   {
     "id": 10032,
@@ -860,7 +918,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10032.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10032.png"
     },
-    "bst": 511
+    "bst": 511,
+    "height": 1.7,
+    "weight": 39
   },
   {
     "id": 10033,
@@ -889,7 +949,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10033.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10033.png"
     },
-    "bst": 641
+    "bst": 641,
+    "height": 2.4,
+    "weight": 155.5
   },
   {
     "id": 10034,
@@ -918,7 +980,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10034.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10034.png"
     },
-    "bst": 650
+    "bst": 650,
+    "height": 1.7,
+    "weight": 110.5
   },
   {
     "id": 10035,
@@ -947,7 +1011,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10035.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10035.png"
     },
-    "bst": 650
+    "bst": 650,
+    "height": 1.7,
+    "weight": 100.5
   },
   {
     "id": 10036,
@@ -975,7 +1041,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10036.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10036.png"
     },
-    "bst": 646
+    "bst": 646,
+    "height": 1.6,
+    "weight": 101.1
   },
   {
     "id": 10037,
@@ -1003,7 +1071,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10037.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10037.png"
     },
-    "bst": 611
+    "bst": 611,
+    "height": 1.2,
+    "weight": 48
   },
   {
     "id": 10038,
@@ -1032,7 +1102,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10038.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10038.png"
     },
-    "bst": 612
+    "bst": 612,
+    "height": 1.4,
+    "weight": 40.5
   },
   {
     "id": 10039,
@@ -1060,7 +1132,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10039.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10039.png"
     },
-    "bst": 611
+    "bst": 611,
+    "height": 2.2,
+    "weight": 100
   },
   {
     "id": 10040,
@@ -1089,7 +1163,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10040.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10040.png"
     },
-    "bst": 613
+    "bst": 613,
+    "height": 1.7,
+    "weight": 59
   },
   {
     "id": 10041,
@@ -1118,7 +1194,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10041.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10041.png"
     },
-    "bst": 659
+    "bst": 659,
+    "height": 6.5,
+    "weight": 305
   },
   {
     "id": 10042,
@@ -1147,7 +1225,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10042.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10042.png"
     },
-    "bst": 631
+    "bst": 631,
+    "height": 2.1,
+    "weight": 79
   },
   {
     "id": 10043,
@@ -1176,7 +1256,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10043.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10043.png"
     },
-    "bst": 801
+    "bst": 801,
+    "height": 2.3,
+    "weight": 127
   },
   {
     "id": 10044,
@@ -1204,7 +1286,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10044.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10044.png"
     },
-    "bst": 801
+    "bst": 801,
+    "height": 1.5,
+    "weight": 33
   },
   {
     "id": 10045,
@@ -1233,7 +1317,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10045.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10045.png"
     },
-    "bst": 628
+    "bst": 628,
+    "height": 1.4,
+    "weight": 61.5
   },
   {
     "id": 10046,
@@ -1262,7 +1348,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10046.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10046.png"
     },
-    "bst": 614
+    "bst": 614,
+    "height": 2,
+    "weight": 125
   },
   {
     "id": 10047,
@@ -1291,7 +1379,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10047.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10047.png"
     },
-    "bst": 616
+    "bst": 616,
+    "height": 1.7,
+    "weight": 62.5
   },
   {
     "id": 10048,
@@ -1320,7 +1410,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10048.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10048.png"
     },
-    "bst": 615
+    "bst": 615,
+    "height": 1.9,
+    "weight": 49.5
   },
   {
     "id": 10049,
@@ -1349,7 +1441,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10049.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10049.png"
     },
-    "bst": 720
+    "bst": 720,
+    "height": 2.5,
+    "weight": 255
   },
   {
     "id": 10050,
@@ -1378,7 +1472,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10050.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10050.png"
     },
-    "bst": 646
+    "bst": 646,
+    "height": 1.9,
+    "weight": 52
   },
   {
     "id": 10051,
@@ -1407,7 +1503,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10051.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10051.png"
     },
-    "bst": 632
+    "bst": 632,
+    "height": 1.6,
+    "weight": 48.4
   },
   {
     "id": 10052,
@@ -1436,7 +1534,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10052.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10052.png"
     },
-    "bst": 490
+    "bst": 490,
+    "height": 1,
+    "weight": 23.5
   },
   {
     "id": 10053,
@@ -1464,7 +1564,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10053.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10053.png"
     },
-    "bst": 644
+    "bst": 644,
+    "height": 2.2,
+    "weight": 395
   },
   {
     "id": 10054,
@@ -1493,7 +1595,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10054.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10054.png"
     },
-    "bst": 522
+    "bst": 522,
+    "height": 1.3,
+    "weight": 31.5
   },
   {
     "id": 10055,
@@ -1521,7 +1625,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10055.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10055.png"
     },
-    "bst": 589
+    "bst": 589,
+    "height": 1.8,
+    "weight": 44
   },
   {
     "id": 10056,
@@ -1549,7 +1655,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10056.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10056.png"
     },
-    "bst": 568
+    "bst": 568,
+    "height": 1.2,
+    "weight": 13
   },
   {
     "id": 10057,
@@ -1577,7 +1685,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10057.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10057.png"
     },
-    "bst": 578
+    "bst": 578,
+    "height": 1.2,
+    "weight": 49
   },
   {
     "id": 10058,
@@ -1606,7 +1716,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10058.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10058.png"
     },
-    "bst": 722
+    "bst": 722,
+    "height": 1.9,
+    "weight": 95
   },
   {
     "id": 10059,
@@ -1635,7 +1747,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10059.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10059.png"
     },
-    "bst": 639
+    "bst": 639,
+    "height": 1.3,
+    "weight": 57.5
   },
   {
     "id": 10060,
@@ -1664,7 +1778,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10060.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10060.png"
     },
-    "bst": 612
+    "bst": 612,
+    "height": 2.7,
+    "weight": 185
   },
   {
     "id": 10061,
@@ -1692,7 +1808,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10061.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10061.png"
     },
-    "bst": 566
+    "bst": 566,
+    "height": 0.2,
+    "weight": 0.9
   },
   {
     "id": 10062,
@@ -1721,7 +1839,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10062.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10062.png"
     },
-    "bst": 716
+    "bst": 716,
+    "height": 1.8,
+    "weight": 52
   },
   {
     "id": 10063,
@@ -1750,7 +1870,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10063.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10063.png"
     },
-    "bst": 716
+    "bst": 716,
+    "height": 2.3,
+    "weight": 70
   },
   {
     "id": 10064,
@@ -1779,7 +1901,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10064.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10064.png"
     },
-    "bst": 655
+    "bst": 655,
+    "height": 1.9,
+    "weight": 102
   },
   {
     "id": 10065,
@@ -1808,7 +1932,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10065.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10065.png"
     },
-    "bst": 644
+    "bst": 644,
+    "height": 1.9,
+    "weight": 55.2
   },
   {
     "id": 10066,
@@ -1837,7 +1963,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10066.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10066.png"
     },
-    "bst": 490
+    "bst": 490,
+    "height": 0.5,
+    "weight": 161
   },
   {
     "id": 10067,
@@ -1866,7 +1994,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10067.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10067.png"
     },
-    "bst": 605
+    "bst": 605,
+    "height": 1.5,
+    "weight": 20.6
   },
   {
     "id": 10068,
@@ -1895,7 +2025,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10068.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10068.png"
     },
-    "bst": 632
+    "bst": 632,
+    "height": 1.6,
+    "weight": 56.4
   },
   {
     "id": 10069,
@@ -1924,7 +2056,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10069.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10069.png"
     },
-    "bst": 566
+    "bst": 566,
+    "height": 1.5,
+    "weight": 32
   },
   {
     "id": 10070,
@@ -1953,7 +2087,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10070.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10070.png"
     },
-    "bst": 574
+    "bst": 574,
+    "height": 2.5,
+    "weight": 130.3
   },
   {
     "id": 10071,
@@ -1982,7 +2118,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10071.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10071.png"
     },
-    "bst": 609
+    "bst": 609,
+    "height": 2,
+    "weight": 120
   },
   {
     "id": 10072,
@@ -2011,7 +2149,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10072.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10072.png"
     },
-    "bst": 625
+    "bst": 625,
+    "height": 10.5,
+    "weight": 740
   },
   {
     "id": 10073,
@@ -2040,7 +2180,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10073.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10073.png"
     },
-    "bst": 596
+    "bst": 596,
+    "height": 2.2,
+    "weight": 50.5
   },
   {
     "id": 10074,
@@ -2068,7 +2210,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10074.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10074.png"
     },
-    "bst": 596
+    "bst": 596,
+    "height": 2.1,
+    "weight": 350.2
   },
   {
     "id": 10075,
@@ -2097,7 +2241,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10075.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10075.png"
     },
-    "bst": 710
+    "bst": 710,
+    "height": 1.1,
+    "weight": 27.8
   },
   {
     "id": 10076,
@@ -2126,7 +2272,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10076.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10076.png"
     },
-    "bst": 716
+    "bst": 716,
+    "height": 2.5,
+    "weight": 942.9
   },
   {
     "id": 10077,
@@ -2154,7 +2302,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10077.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10077.png"
     },
-    "bst": 790
+    "bst": 790,
+    "height": 9.8,
+    "weight": 430
   },
   {
     "id": 10078,
@@ -2183,7 +2333,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10078.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10078.png"
     },
-    "bst": 790
+    "bst": 790,
+    "height": 5,
+    "weight": 999.7
   },
   {
     "id": 10079,
@@ -2212,7 +2364,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10079.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10079.png"
     },
-    "bst": 801
+    "bst": 801,
+    "height": 10.8,
+    "weight": 392
   },
   {
     "id": 10086,
@@ -2241,7 +2395,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10086.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10086.png"
     },
-    "bst": 696
+    "bst": 696,
+    "height": 6.5,
+    "weight": 490
   },
   {
     "id": 10087,
@@ -2270,7 +2426,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10087.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10087.png"
     },
-    "bst": 574
+    "bst": 574,
+    "height": 2.5,
+    "weight": 320.5
   },
   {
     "id": 10088,
@@ -2299,7 +2457,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10088.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10088.png"
     },
-    "bst": 593
+    "bst": 593,
+    "height": 1.3,
+    "weight": 28.3
   },
   {
     "id": 10089,
@@ -2328,7 +2488,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10089.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10089.png"
     },
-    "bst": 719
+    "bst": 719,
+    "height": 1.8,
+    "weight": 112.6
   },
   {
     "id": 10090,
@@ -2357,7 +2519,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10090.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10090.png"
     },
-    "bst": 508
+    "bst": 508,
+    "height": 1.4,
+    "weight": 40.5
   },
   {
     "id": 10091,
@@ -2386,7 +2550,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10091.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10091.png"
     },
-    "bst": 259
+    "bst": 259,
+    "height": 0.3,
+    "weight": 3.8
   },
   {
     "id": 10092,
@@ -2415,7 +2581,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10092.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10092.png"
     },
-    "bst": 428
+    "bst": 428,
+    "height": 0.7,
+    "weight": 25.5
   },
   {
     "id": 10093,
@@ -2444,7 +2612,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10093.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10093.png"
     },
-    "bst": 428
+    "bst": 428,
+    "height": 1.4,
+    "weight": 105
   },
   {
     "id": 10100,
@@ -2473,7 +2643,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10100.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10100.png"
     },
-    "bst": 497
+    "bst": 497,
+    "height": 0.7,
+    "weight": 21
   },
   {
     "id": 10101,
@@ -2502,7 +2674,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10101.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10101.png"
     },
-    "bst": 310
+    "bst": 310,
+    "height": 0.7,
+    "weight": 40
   },
   {
     "id": 10102,
@@ -2531,7 +2705,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10102.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10102.png"
     },
-    "bst": 465
+    "bst": 465,
+    "height": 1.2,
+    "weight": 55
   },
   {
     "id": 10103,
@@ -2559,7 +2735,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10103.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10103.png"
     },
-    "bst": 307
+    "bst": 307,
+    "height": 0.6,
+    "weight": 9.9
   },
   {
     "id": 10104,
@@ -2588,7 +2766,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10104.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10104.png"
     },
-    "bst": 520
+    "bst": 520,
+    "height": 1.1,
+    "weight": 19.9
   },
   {
     "id": 10105,
@@ -2617,7 +2797,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10105.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10105.png"
     },
-    "bst": 267
+    "bst": 267,
+    "height": 0.2,
+    "weight": 1
   },
   {
     "id": 10106,
@@ -2646,7 +2828,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10106.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10106.png"
     },
-    "bst": 432
+    "bst": 432,
+    "height": 0.7,
+    "weight": 66.6
   },
   {
     "id": 10107,
@@ -2674,7 +2858,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10107.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10107.png"
     },
-    "bst": 298
+    "bst": 298,
+    "height": 0.4,
+    "weight": 4.2
   },
   {
     "id": 10108,
@@ -2702,7 +2888,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10108.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10108.png"
     },
-    "bst": 453
+    "bst": 453,
+    "height": 1.1,
+    "weight": 33
   },
   {
     "id": 10109,
@@ -2731,7 +2919,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10109.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10109.png"
     },
-    "bst": 308
+    "bst": 308,
+    "height": 0.4,
+    "weight": 20.3
   },
   {
     "id": 10110,
@@ -2760,7 +2950,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10110.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10110.png"
     },
-    "bst": 401
+    "bst": 401,
+    "height": 1,
+    "weight": 110
   },
   {
     "id": 10111,
@@ -2789,7 +2981,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10111.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10111.png"
     },
-    "bst": 511
+    "bst": 511,
+    "height": 1.7,
+    "weight": 316
   },
   {
     "id": 10112,
@@ -2818,7 +3012,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10112.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10112.png"
     },
-    "bst": 341
+    "bst": 341,
+    "height": 0.7,
+    "weight": 42
   },
   {
     "id": 10113,
@@ -2847,7 +3043,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10113.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10113.png"
     },
-    "bst": 521
+    "bst": 521,
+    "height": 1,
+    "weight": 52
   },
   {
     "id": 10114,
@@ -2876,7 +3074,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10114.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10114.png"
     },
-    "bst": 549
+    "bst": 549,
+    "height": 10.9,
+    "weight": 415.6
   },
   {
     "id": 10115,
@@ -2905,7 +3105,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10115.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10115.png"
     },
-    "bst": 437
+    "bst": 437,
+    "height": 1,
+    "weight": 34
   },
   {
     "id": 10117,
@@ -2934,7 +3136,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10117.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10117.png"
     },
-    "bst": 654
+    "bst": 654,
+    "height": 1.5,
+    "weight": 40
   },
   {
     "id": 10120,
@@ -2963,7 +3167,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10120.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10120.png"
     },
-    "bst": 751
+    "bst": 751,
+    "height": 4.5,
+    "weight": 610
   },
   {
     "id": 10121,
@@ -2991,7 +3197,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10121.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10121.png"
     },
-    "bst": 436
+    "bst": 436,
+    "height": 1.4,
+    "weight": 60
   },
   {
     "id": 10122,
@@ -3020,7 +3228,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10122.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10122.png"
     },
-    "bst": 515
+    "bst": 515,
+    "height": 2.6,
+    "weight": 147.5
   },
   {
     "id": 10123,
@@ -3049,7 +3259,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10123.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10123.png"
     },
-    "bst": 491
+    "bst": 491,
+    "height": 0.6,
+    "weight": 3.4
   },
   {
     "id": 10124,
@@ -3078,7 +3290,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10124.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10124.png"
     },
-    "bst": 491
+    "bst": 491,
+    "height": 0.6,
+    "weight": 3.4
   },
   {
     "id": 10125,
@@ -3107,7 +3321,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10125.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10125.png"
     },
-    "bst": 491
+    "bst": 491,
+    "height": 0.6,
+    "weight": 3.4
   },
   {
     "id": 10126,
@@ -3135,7 +3351,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10126.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10126.png"
     },
-    "bst": 504
+    "bst": 504,
+    "height": 1.1,
+    "weight": 25
   },
   {
     "id": 10127,
@@ -3163,7 +3381,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10127.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10127.png"
     },
-    "bst": 629
+    "bst": 629,
+    "height": 8.2,
+    "weight": 78.6
   },
   {
     "id": 10128,
@@ -3191,7 +3411,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10128.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10128.png"
     },
-    "bst": 494
+    "bst": 494,
+    "height": 1.5,
+    "weight": 58
   },
   {
     "id": 10129,
@@ -3220,7 +3442,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10129.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10129.png"
     },
-    "bst": 494
+    "bst": 494,
+    "height": 2.1,
+    "weight": 81
   },
   {
     "id": 10143,
@@ -3249,7 +3473,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10143.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10143.png"
     },
-    "bst": 487
+    "bst": 487,
+    "height": 0.2,
+    "weight": 0.7
   },
   {
     "id": 10144,
@@ -3278,7 +3504,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10144.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10144.png"
     },
-    "bst": 487
+    "bst": 487,
+    "height": 0.4,
+    "weight": 2.8
   },
   {
     "id": 10145,
@@ -3307,7 +3535,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10145.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10145.png"
     },
-    "bst": 487
+    "bst": 487,
+    "height": 0.4,
+    "weight": 2.8
   },
   {
     "id": 10146,
@@ -3336,7 +3566,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10146.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10146.png"
     },
-    "bst": 615
+    "bst": 615,
+    "height": 2.4,
+    "weight": 207.5
   },
   {
     "id": 10147,
@@ -3365,7 +3597,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10147.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10147.png"
     },
-    "bst": 616
+    "bst": 616,
+    "height": 1,
+    "weight": 80.5
   },
   {
     "id": 10149,
@@ -3394,7 +3628,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10149.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10149.png"
     },
-    "bst": 437
+    "bst": 437,
+    "height": 1.7,
+    "weight": 98
   },
   {
     "id": 10150,
@@ -3423,7 +3659,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10150.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10150.png"
     },
-    "bst": 476
+    "bst": 476,
+    "height": 0.4,
+    "weight": 2
   },
   {
     "id": 10152,
@@ -3451,7 +3689,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10152.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10152.png"
     },
-    "bst": 502
+    "bst": 502,
+    "height": 0.8,
+    "weight": 25
   },
   {
     "id": 10153,
@@ -3480,7 +3720,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10153.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10153.png"
     },
-    "bst": 468
+    "bst": 468,
+    "height": 3.1,
+    "weight": 217.5
   },
   {
     "id": 10154,
@@ -3509,7 +3751,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10154.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10154.png"
     },
-    "bst": 448
+    "bst": 448,
+    "height": 0.6,
+    "weight": 13
   },
   {
     "id": 10155,
@@ -3538,7 +3782,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10155.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10155.png"
     },
-    "bst": 699
+    "bst": 699,
+    "height": 3.8,
+    "weight": 460
   },
   {
     "id": 10156,
@@ -3567,7 +3813,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10156.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10156.png"
     },
-    "bst": 699
+    "bst": 699,
+    "height": 4.2,
+    "weight": 350
   },
   {
     "id": 10157,
@@ -3596,7 +3844,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10157.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10157.png"
     },
-    "bst": 773
+    "bst": 773,
+    "height": 7.5,
+    "weight": 230
   },
   {
     "id": 10161,
@@ -3624,7 +3874,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10161.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10161.png"
     },
-    "bst": 300
+    "bst": 300,
+    "height": 0.4,
+    "weight": 7.5
   },
   {
     "id": 10162,
@@ -3652,7 +3904,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10162.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10162.png"
     },
-    "bst": 420
+    "bst": 420,
+    "height": 0.8,
+    "weight": 24
   },
   {
     "id": 10163,
@@ -3681,7 +3935,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10163.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10163.png"
     },
-    "bst": 513
+    "bst": 513,
+    "height": 1.7,
+    "weight": 80
   },
   {
     "id": 10164,
@@ -3709,7 +3965,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10164.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10164.png"
     },
-    "bst": 333
+    "bst": 333,
+    "height": 1.2,
+    "weight": 36
   },
   {
     "id": 10165,
@@ -3738,7 +3996,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10165.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10165.png"
     },
-    "bst": 509
+    "bst": 509,
+    "height": 1.6,
+    "weight": 70.5
   },
   {
     "id": 10166,
@@ -3766,7 +4026,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10166.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10166.png"
     },
-    "bst": 387
+    "bst": 387,
+    "height": 0.8,
+    "weight": 42
   },
   {
     "id": 10167,
@@ -3795,7 +4057,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10167.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10167.png"
     },
-    "bst": 503
+    "bst": 503,
+    "height": 3,
+    "weight": 16
   },
   {
     "id": 10168,
@@ -3824,7 +4088,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10168.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10168.png"
     },
-    "bst": 470
+    "bst": 470,
+    "height": 1.4,
+    "weight": 56.8
   },
   {
     "id": 10169,
@@ -3853,7 +4119,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10169.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10169.png"
     },
-    "bst": 598
+    "bst": 598,
+    "height": 1.7,
+    "weight": 50.9
   },
   {
     "id": 10170,
@@ -3882,7 +4150,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10170.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10170.png"
     },
-    "bst": 598
+    "bst": 598,
+    "height": 1.6,
+    "weight": 58.2
   },
   {
     "id": 10171,
@@ -3911,7 +4181,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10171.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10171.png"
     },
-    "bst": 598
+    "bst": 598,
+    "height": 2,
+    "weight": 66
   },
   {
     "id": 10172,
@@ -3940,7 +4212,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10172.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10172.png"
     },
-    "bst": 509
+    "bst": 509,
+    "height": 1.8,
+    "weight": 79.5
   },
   {
     "id": 10173,
@@ -3968,7 +4242,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10173.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10173.png"
     },
-    "bst": 422
+    "bst": 422,
+    "height": 0.6,
+    "weight": 0.5
   },
   {
     "id": 10174,
@@ -3997,7 +4273,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10174.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10174.png"
     },
-    "bst": 248
+    "bst": 248,
+    "height": 0.4,
+    "weight": 17.5
   },
   {
     "id": 10175,
@@ -4026,7 +4304,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10175.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10175.png"
     },
-    "bst": 436
+    "bst": 436,
+    "height": 0.5,
+    "weight": 32.5
   },
   {
     "id": 10176,
@@ -4054,7 +4334,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10176.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10176.png"
     },
-    "bst": 329
+    "bst": 329,
+    "height": 0.7,
+    "weight": 40
   },
   {
     "id": 10177,
@@ -4082,7 +4364,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10177.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10177.png"
     },
-    "bst": 501
+    "bst": 501,
+    "height": 1.7,
+    "weight": 120
   },
   {
     "id": 10178,
@@ -4111,7 +4395,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10178.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10178.png"
     },
-    "bst": 561
+    "bst": 561,
+    "height": 1.7,
+    "weight": 120
   },
   {
     "id": 10179,
@@ -4140,7 +4426,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10179.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10179.png"
     },
-    "bst": 311
+    "bst": 311,
+    "height": 0.5,
+    "weight": 1.5
   },
   {
     "id": 10180,
@@ -4169,7 +4457,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10180.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10180.png"
     },
-    "bst": 493
+    "bst": 493,
+    "height": 0.7,
+    "weight": 20.5
   },
   {
     "id": 10181,
@@ -4198,7 +4488,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10181.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10181.png"
     },
-    "bst": 497
+    "bst": 497,
+    "height": 1.2,
+    "weight": 33.5
   },
   {
     "id": 10184,
@@ -4227,7 +4519,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10184.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10184.png"
     },
-    "bst": 517
+    "bst": 517,
+    "height": 1.6,
+    "weight": 40
   },
   {
     "id": 10185,
@@ -4255,7 +4549,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10185.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10185.png"
     },
-    "bst": 485
+    "bst": 485,
+    "height": 1.4,
+    "weight": 89
   },
   {
     "id": 10187,
@@ -4284,7 +4580,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10187.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10187.png"
     },
-    "bst": 448
+    "bst": 448,
+    "height": 0.3,
+    "weight": 3
   },
   {
     "id": 10188,
@@ -4313,7 +4611,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10188.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10188.png"
     },
-    "bst": 718
+    "bst": 718,
+    "height": 2.8,
+    "weight": 355
   },
   {
     "id": 10189,
@@ -4342,7 +4642,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10189.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10189.png"
     },
-    "bst": 718
+    "bst": 718,
+    "height": 2.9,
+    "weight": 785
   },
   {
     "id": 10190,
@@ -4371,7 +4673,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10190.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10190.png"
     },
-    "bst": 1176
+    "bst": 1176,
+    "height": 100,
+    "weight": 0
   },
   {
     "id": 10191,
@@ -4400,7 +4704,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10191.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10191.png"
     },
-    "bst": 570
+    "bst": 570,
+    "height": 1.9,
+    "weight": 105
   },
   {
     "id": 10192,
@@ -4429,7 +4735,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10192.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10192.png"
     },
-    "bst": 621
+    "bst": 621,
+    "height": 1.8,
+    "weight": 70
   },
   {
     "id": 10193,
@@ -4458,7 +4766,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10193.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10193.png"
     },
-    "bst": 700
+    "bst": 700,
+    "height": 2.4,
+    "weight": 809.1
   },
   {
     "id": 10194,
@@ -4487,7 +4797,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10194.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10194.png"
     },
-    "bst": 700
+    "bst": 700,
+    "height": 2.4,
+    "weight": 53.6
   },
   {
     "id": 10195,
@@ -4516,7 +4828,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10195.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10195.png"
     },
-    "bst": 541
+    "bst": 541,
+    "height": 24,
+    "weight": 1000
   },
   {
     "id": 10196,
@@ -4545,7 +4859,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10196.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10196.png"
     },
-    "bst": 550
+    "bst": 550,
+    "height": 28,
+    "weight": 1000
   },
   {
     "id": 10197,
@@ -4573,7 +4889,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10197.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10197.png"
     },
-    "bst": 546
+    "bst": 546,
+    "height": 25,
+    "weight": 1000
   },
   {
     "id": 10198,
@@ -4602,7 +4920,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10198.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10198.png"
     },
-    "bst": 407
+    "bst": 407,
+    "height": 17,
+    "weight": 1000
   },
   {
     "id": 10199,
@@ -4630,7 +4950,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10199.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10199.png"
     },
-    "bst": 327
+    "bst": 327,
+    "height": 21,
+    "weight": 1000
   },
   {
     "id": 10200,
@@ -4658,7 +4980,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10200.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10200.png"
     },
-    "bst": 298
+    "bst": 298,
+    "height": 33,
+    "weight": 1000
   },
   {
     "id": 10201,
@@ -4686,7 +5010,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10201.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10201.png"
     },
-    "bst": 523
+    "bst": 523,
+    "height": 25,
+    "weight": 1000
   },
   {
     "id": 10202,
@@ -4715,7 +5041,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10202.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10202.png"
     },
-    "bst": 512
+    "bst": 512,
+    "height": 20,
+    "weight": 1000
   },
   {
     "id": 10203,
@@ -4743,7 +5071,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10203.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10203.png"
     },
-    "bst": 486
+    "bst": 486,
+    "height": 19,
+    "weight": 1000
   },
   {
     "id": 10204,
@@ -4772,7 +5102,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10204.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10204.png"
     },
-    "bst": 561
+    "bst": 561,
+    "height": 24,
+    "weight": 1000
   },
   {
     "id": 10205,
@@ -4800,7 +5132,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10205.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10205.png"
     },
-    "bst": 336
+    "bst": 336,
+    "height": 18,
+    "weight": 1000
   },
   {
     "id": 10206,
@@ -4828,7 +5162,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10206.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10206.png"
     },
-    "bst": 572
+    "bst": 572,
+    "height": 35,
+    "weight": 1000
   },
   {
     "id": 10207,
@@ -4856,7 +5192,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10207.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10207.png"
     },
-    "bst": 490
+    "bst": 490,
+    "height": 21,
+    "weight": 1000
   },
   {
     "id": 10208,
@@ -4884,7 +5222,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10208.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10208.png"
     },
-    "bst": 627
+    "bst": 627,
+    "height": 25,
+    "weight": 1000
   },
   {
     "id": 10209,
@@ -4912,7 +5252,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10209.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10209.png"
     },
-    "bst": 550
+    "bst": 550,
+    "height": 28,
+    "weight": 1000
   },
   {
     "id": 10210,
@@ -4940,7 +5282,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10210.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10210.png"
     },
-    "bst": 546
+    "bst": 546,
+    "height": 27,
+    "weight": 1000
   },
   {
     "id": 10211,
@@ -4968,7 +5312,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10211.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10211.png"
     },
-    "bst": 544
+    "bst": 544,
+    "height": 40,
+    "weight": 1000
   },
   {
     "id": 10212,
@@ -4997,7 +5343,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10212.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10212.png"
     },
-    "bst": 515
+    "bst": 515,
+    "height": 14,
+    "weight": 1000
   },
   {
     "id": 10213,
@@ -5026,7 +5374,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10213.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10213.png"
     },
-    "bst": 517
+    "bst": 517,
+    "height": 14,
+    "weight": 1000
   },
   {
     "id": 10214,
@@ -5055,7 +5405,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10214.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10214.png"
     },
-    "bst": 503
+    "bst": 503,
+    "height": 24,
+    "weight": 1000
   },
   {
     "id": 10215,
@@ -5084,7 +5436,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10215.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10215.png"
     },
-    "bst": 532
+    "bst": 532,
+    "height": 42,
+    "weight": 1000
   },
   {
     "id": 10216,
@@ -5113,7 +5467,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10216.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10216.png"
     },
-    "bst": 499
+    "bst": 499,
+    "height": 24,
+    "weight": 1000
   },
   {
     "id": 10217,
@@ -5142,7 +5498,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10217.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10217.png"
     },
-    "bst": 507
+    "bst": 507,
+    "height": 24,
+    "weight": 1000
   },
   {
     "id": 10218,
@@ -5170,7 +5528,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10218.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10218.png"
     },
-    "bst": 524
+    "bst": 524,
+    "height": 22,
+    "weight": 1000
   },
   {
     "id": 10219,
@@ -5199,7 +5559,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10219.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10219.png"
     },
-    "bst": 517
+    "bst": 517,
+    "height": 24,
+    "weight": 1000
   },
   {
     "id": 10220,
@@ -5228,7 +5590,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10220.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10220.png"
     },
-    "bst": 545
+    "bst": 545,
+    "height": 75,
+    "weight": 1000
   },
   {
     "id": 10221,
@@ -5257,7 +5621,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10221.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10221.png"
     },
-    "bst": 521
+    "bst": 521,
+    "height": 26,
+    "weight": 1000
   },
   {
     "id": 10222,
@@ -5286,7 +5652,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10222.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10222.png"
     },
-    "bst": 529
+    "bst": 529,
+    "height": 32,
+    "weight": 1000
   },
   {
     "id": 10223,
@@ -5314,7 +5682,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10223.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10223.png"
     },
-    "bst": 508
+    "bst": 508,
+    "height": 30,
+    "weight": 1000
   },
   {
     "id": 10224,
@@ -5342,7 +5712,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10224.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10224.png"
     },
-    "bst": 524
+    "bst": 524,
+    "height": 23,
+    "weight": 1000
   },
   {
     "id": 10225,
@@ -5371,7 +5743,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10225.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10225.png"
     },
-    "bst": 549
+    "bst": 549,
+    "height": 43,
+    "weight": 1000
   },
   {
     "id": 10226,
@@ -5400,7 +5774,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10226.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10226.png"
     },
-    "bst": 570
+    "bst": 570,
+    "height": 29,
+    "weight": 1000
   },
   {
     "id": 10227,
@@ -5429,7 +5805,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10227.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10227.png"
     },
-    "bst": 570
+    "bst": 570,
+    "height": 26,
+    "weight": 1000
   },
   {
     "id": 10228,
@@ -5458,7 +5836,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10228.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10228.png"
     },
-    "bst": 517
+    "bst": 517,
+    "height": 24,
+    "weight": 1000
   },
   {
     "id": 10229,
@@ -5487,7 +5867,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10229.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10229.png"
     },
-    "bst": 362
+    "bst": 362,
+    "height": 0.8,
+    "weight": 22.7
   },
   {
     "id": 10230,
@@ -5516,7 +5898,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10230.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10230.png"
     },
-    "bst": 574
+    "bst": 574,
+    "height": 2,
+    "weight": 168
   },
   {
     "id": 10231,
@@ -5545,7 +5929,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10231.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10231.png"
     },
-    "bst": 338
+    "bst": 338,
+    "height": 0.5,
+    "weight": 13
   },
   {
     "id": 10232,
@@ -5574,7 +5960,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10232.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10232.png"
     },
-    "bst": 502
+    "bst": 502,
+    "height": 1.2,
+    "weight": 71
   },
   {
     "id": 10233,
@@ -5603,7 +5991,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10233.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10233.png"
     },
-    "bst": 549
+    "bst": 549,
+    "height": 1.6,
+    "weight": 69.8
   },
   {
     "id": 10234,
@@ -5632,7 +6022,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10234.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10234.png"
     },
-    "bst": 453
+    "bst": 453,
+    "height": 0.5,
+    "weight": 3.9
   },
   {
     "id": 10235,
@@ -5661,7 +6053,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10235.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10235.png"
     },
-    "bst": 441
+    "bst": 441,
+    "height": 0.9,
+    "weight": 27
   },
   {
     "id": 10236,
@@ -5690,7 +6084,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10236.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10236.png"
     },
-    "bst": 546
+    "bst": 546,
+    "height": 1.5,
+    "weight": 58.2
   },
   {
     "id": 10237,
@@ -5719,7 +6115,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10237.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10237.png"
     },
-    "bst": 494
+    "bst": 494,
+    "height": 1.2,
+    "weight": 19.2
   },
   {
     "id": 10238,
@@ -5748,7 +6146,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10238.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10238.png"
     },
-    "bst": 337
+    "bst": 337,
+    "height": 0.7,
+    "weight": 12.5
   },
   {
     "id": 10239,
@@ -5777,7 +6177,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10239.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10239.png"
     },
-    "bst": 521
+    "bst": 521,
+    "height": 1.6,
+    "weight": 73
   },
   {
     "id": 10240,
@@ -5806,7 +6208,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10240.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10240.png"
     },
-    "bst": 532
+    "bst": 532,
+    "height": 1.7,
+    "weight": 43.4
   },
   {
     "id": 10241,
@@ -5835,7 +6239,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10241.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10241.png"
     },
-    "bst": 464
+    "bst": 464,
+    "height": 0.7,
+    "weight": 68.5
   },
   {
     "id": 10242,
@@ -5864,7 +6270,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10242.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10242.png"
     },
-    "bst": 616
+    "bst": 616,
+    "height": 1.7,
+    "weight": 334.1
   },
   {
     "id": 10243,
@@ -5893,7 +6301,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10243.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10243.png"
     },
-    "bst": 533
+    "bst": 533,
+    "height": 1.4,
+    "weight": 262.4
   },
   {
     "id": 10244,
@@ -5922,7 +6332,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10244.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10244.png"
     },
-    "bst": 548
+    "bst": 548,
+    "height": 1.6,
+    "weight": 37
   },
   {
     "id": 10245,
@@ -5951,7 +6363,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10245.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10245.png"
     },
-    "bst": 700
+    "bst": 700,
+    "height": 7,
+    "weight": 848.7
   },
   {
     "id": 10246,
@@ -5980,7 +6394,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10246.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10246.png"
     },
-    "bst": 698
+    "bst": 698,
+    "height": 6.3,
+    "weight": 659
   },
   {
     "id": 10247,
@@ -6008,7 +6424,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10247.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10247.png"
     },
-    "bst": 474
+    "bst": 474,
+    "height": 1,
+    "weight": 18
   },
   {
     "id": 10248,
@@ -6037,7 +6455,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10248.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10248.png"
     },
-    "bst": 554
+    "bst": 554,
+    "height": 3,
+    "weight": 110
   },
   {
     "id": 10249,
@@ -6066,7 +6486,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10249.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10249.png"
     },
-    "bst": 595
+    "bst": 595,
+    "height": 1.6,
+    "weight": 48
   },
   {
     "id": 10250,
@@ -6094,7 +6516,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10250.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10250.png"
     },
-    "bst": 505
+    "bst": 505,
+    "height": 1.4,
+    "weight": 115
   },
   {
     "id": 10251,
@@ -6123,7 +6547,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10251.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10251.png"
     },
-    "bst": 505
+    "bst": 505,
+    "height": 1.4,
+    "weight": 85
   },
   {
     "id": 10252,
@@ -6152,7 +6578,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10252.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10252.png"
     },
-    "bst": 505
+    "bst": 505,
+    "height": 1.4,
+    "weight": 110
   },
   {
     "id": 10253,
@@ -6181,7 +6609,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10253.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10253.png"
     },
-    "bst": 221
+    "bst": 221,
+    "height": 0.4,
+    "weight": 11
   },
   {
     "id": 10256,
@@ -6209,7 +6639,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10256.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10256.png"
     },
-    "bst": 670
+    "bst": 670,
+    "height": 1.8,
+    "weight": 97.4
   },
   {
     "id": 10263,
@@ -6237,7 +6669,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10263.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10263.png"
     },
-    "bst": 309
+    "bst": 309,
+    "height": 0.1,
+    "weight": 1
   },
   {
     "id": 10264,
@@ -6266,7 +6700,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1007.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/1007.png"
     },
-    "bst": 690
+    "bst": 690,
+    "height": 3.5,
+    "weight": 303
   },
   {
     "id": 10265,
@@ -6295,7 +6731,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1007.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/1007.png"
     },
-    "bst": 690
+    "bst": 690,
+    "height": 3.5,
+    "weight": 303
   },
   {
     "id": 10266,
@@ -6324,7 +6762,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1007.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/1007.png"
     },
-    "bst": 690
+    "bst": 690,
+    "height": 3.5,
+    "weight": 303
   },
   {
     "id": 10267,
@@ -6353,7 +6793,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1007.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/1007.png"
     },
-    "bst": 690
+    "bst": 690,
+    "height": 3.5,
+    "weight": 303
   },
   {
     "id": 10268,
@@ -6382,7 +6824,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1008.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/1008.png"
     },
-    "bst": 690
+    "bst": 690,
+    "height": 2.8,
+    "weight": 240
   },
   {
     "id": 10269,
@@ -6411,7 +6855,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1008.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/1008.png"
     },
-    "bst": 690
+    "bst": 690,
+    "height": 2.8,
+    "weight": 240
   },
   {
     "id": 10270,
@@ -6440,7 +6886,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1008.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/1008.png"
     },
-    "bst": 690
+    "bst": 690,
+    "height": 2.8,
+    "weight": 240
   },
   {
     "id": 10271,
@@ -6469,7 +6917,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1008.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/1008.png"
     },
-    "bst": 690
+    "bst": 690,
+    "height": 2.8,
+    "weight": 240
   },
   {
     "id": 10272,
@@ -6498,7 +6948,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10272.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10272.png"
     },
-    "bst": 578
+    "bst": 578,
+    "height": 2.4,
+    "weight": 290
   },
   {
     "id": 10273,
@@ -6527,7 +6979,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10273.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10273.png"
     },
-    "bst": 566
+    "bst": 566,
+    "height": 1.2,
+    "weight": 39.8
   },
   {
     "id": 10274,
@@ -6556,7 +7010,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10274.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10274.png"
     },
-    "bst": 566
+    "bst": 566,
+    "height": 1.2,
+    "weight": 39.8
   },
   {
     "id": 10275,
@@ -6585,7 +7041,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10275.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10275.png"
     },
-    "bst": 566
+    "bst": 566,
+    "height": 1.2,
+    "weight": 39.8
   },
   {
     "id": 10276,
@@ -6613,7 +7071,9 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10276.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10276.png"
     },
-    "bst": 619
+    "bst": 619,
+    "height": 0.3,
+    "weight": 16
   },
   {
     "id": 10277,
@@ -6641,6 +7101,8 @@
       "normal": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10277.png",
       "shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/10277.png"
     },
-    "bst": 732
+    "bst": 732,
+    "height": 1.7,
+    "weight": 77
   }
 ]
